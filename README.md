@@ -28,7 +28,7 @@ taken out?** This project answers that with public data only:
 Rewritten automatically after every run.
 
 <!-- RESULTS:START -->
-_TLC trip records Jan 2023 to Oct 2026 · 1,054M taxi and ride-hail trips · 38 taxi zones inside the toll zone (per-trip congestion fees in the trip records) · last run 2026-12-21 22:14 UTC_
+_TLC trip records Jan 2023 to Oct 2026 · 1,054M taxi and ride-hail trips · 38 taxi zones inside the toll zone (per-trip congestion fees in the trip records) · last run 2026-12-28 23:57 UTC_
 
 **Speed of taxi and app-ride trips inside the zone**, weekday toll hours, vs. Manhattan above 60th St:
 
@@ -64,7 +64,7 @@ _TLC trip records Jan 2023 to Oct 2026 · 1,054M taxi and ride-hail trips · 38 
 
 **Trips, latest 12 toll months vs. a year earlier:** within the zone -3.5% · into the zone -1.5% · out of the zone -0.7% · outside the zone +8.2%
 
-**Vehicles entering the zone (MTA):** 483,131 per weekday in 2026, -3.9% vs. the same days of 2025 (Jan 5 to Dec 12).
+**Vehicles entering the zone (MTA):** 483,779 per weekday in 2026, -3.8% vs. the same days of 2025 (Jan 5 to Dec 19).
 <!-- RESULTS:END -->
 
 ## Explore it yourself
